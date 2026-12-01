@@ -57,6 +57,6 @@ public class Box<T> {
     if (a.compareTo(b) >= 0) {
       return a;
     }
-    return a;
+    return b;
   }
 }

@@ -180,7 +180,6 @@ public class NumberTriangle {
     // TODO: define any variables that you want to use to keep track of things
     //       between iterations of the loop below (for example, the row of
     //       NumberTriangle objects that you built on the previous iteration).
-    List<NumberTriangle> currentRow = new ArrayList<>();
 
     // We need to return the top of the NumberTriangle, so here is a variable for it.
     NumberTriangle top = null;
@@ -188,6 +187,7 @@ public class NumberTriangle {
 
     String line = br.readLine();
     while (line != null) {
+      List<NumberTriangle> currentRow = new ArrayList<>();
       for (String text : line.split(" ")) {
         currentRow.add(new NumberTriangle((Integer.parseInt(text))));
       }
